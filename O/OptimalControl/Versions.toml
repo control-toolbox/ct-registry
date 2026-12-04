@@ -42,3 +42,6 @@ git-tree-sha1 = "f87943a0923ddcdfe29fe3ec4e12d01786d4ef4a"
 
 ["2.2.1-beta"]
 git-tree-sha1 = "07c2d96cde77525ad4c354547a34a068132f314d"
+
+["3.0.0-beta"]
+git-tree-sha1 = "9305d84b5584f2022ed1e3e0686c3c43fa4abaef"
