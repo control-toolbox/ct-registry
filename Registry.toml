@@ -7,6 +7,7 @@ description = "ct: control toolbox registry"
 1c39547c-7794-42f7-af83-d98194f657c2 = { name = "CTFlows", path = "C/CTFlows" }
 32681960-a1b1-40db-9bff-a1ca817385d1 = { name = "CTParser", path = "C/CTParser" }
 34c4fa32-2049-4079-8329-de33c2a22e2d = { name = "CTModels", path = "C/CTModels" }
+52a8b12f-c57c-45e4-b824-48f740bed6d1 = { name = "OptimalControlModels", path = "O/OptimalControlModels" }
 54762871-cc72-4466-b8e8-f6c8b58076cd = { name = "CTBase", path = "C/CTBase" }
 5f98b655-cc9a-415a-b60e-744165666948 = { name = "OptimalControl", path = "O/OptimalControl" }
 6880e05b-3a7d-4cac-887c-30cb52c5fdde = { name = "CTLie", path = "C/CTLie" }
