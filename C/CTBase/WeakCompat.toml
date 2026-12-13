@@ -13,3 +13,8 @@ Plots = "1"
 
 ["0.30-0"]
 Makie = "0.24"
+
+["0.30.19-0"]
+Aqua = "0.8"
+ForwardDiff = "1"
+Mooncake = "0.5"
