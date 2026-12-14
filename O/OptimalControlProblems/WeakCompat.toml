@@ -2,3 +2,6 @@
 JuMP = "1"
 ModelingToolkit = "11"
 OptimalControl = "3"
+
+["0.6.1-0"]
+OptimalControlModels = "0.3.1-0.3"
